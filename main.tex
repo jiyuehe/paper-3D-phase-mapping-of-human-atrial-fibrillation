@@ -1,0 +1,597 @@
+% \documentclass[journal]{IEEEtran} % two columns
+\documentclass[journal,onecolumn]{IEEEtran} % one column
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{color}
+\usepackage{xcolor}
+\usepackage{subfiles}
+\usepackage{float}
+\usepackage{blindtext}
+\usepackage{lipsum}
+\usepackage{gensymb}
+
+\graphicspath{{figure/}}
+
+\begin{document}
+
+\title{3D Phase Mapping of Human Atrial Fibrillation: Observations of Rotor Characteristics}
+
+\author{John Bullinga, Jiyue He
+\thanks{J. Bullinga, MD, Penn Presbyterian Medical Center, Philadelphia, PA. J. He, MS, Penn Medicine, Philadelphia, PA. Dec 2013.}}
+
+\maketitle
+
+\section{Introduction}
+Mechanisms perpetuating human atrial fibrillation (AF) may be characterized using phase mapping techniques and contact electrograms.  The utility of phase maps of atrial fibrillation displayed in 2D are limited due to poor representation and translation to cardiac anatomy.  We present a new system for directly creating 3D phase maps on cardiac anatomy obtained from a 3D mapping system or a uniform sphere using analysis of electrograms from a multi-electrode basket catheter (MBC).
+
+\section{Methods}
+Ten patients underwent left atrial instrumentation with a MBC in persistent of induced AF at the time of their scheduled AF ablation. Sixty second bipolar electrograms (filtered 30-500 Hz) were recorded twice in each patient from the MBC. Anatomic maps were obtained from an impedance based mapping system (Velocity, St. Jude Medical), field scaling was performed and converted to linear distance.  In cases of incomplete or distorted anatomy, analysis was performed on a 3D sphere.  Custom software analyzed electrograms and solved 3D phase maps onto the patient specific anatomic maps or 3D sphere.  Phase singularities (PS) which persisted greater than 3 rotations and with an average migration velocity less than one mm/ms were defined as a rotor source (RS). Focal sources (FS) were defined by centrifugal propagation.  The locations and durations of the 6 longest PS were analyzed in detail for each 60 second recording.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width = 0.95\textwidth]{figure/1.png}
+\caption{Phase singularity analysis of the multi-electrode basket catheter. Yellow line depicts the activation wavefront.}
+\label{fig:1}
+\end{figure}
+
+\section{Conclusion}
+Phase mapping directly onto patient specific anatomy may provide anatomic insight into potential sources perpetuating atrial fibrillation.  The longest duration rotor sources have spatio-temporal stability and may be potential targets for ablation of atrial fibrillation.  New catheter designs are needed for improved spatial dispersion of electrodes to facilitate phase mapping of atrial fibrillation.
+
+% \begin{IEEEkeywords}
+% keyword
+% \end{IEEEkeywords}
+
+\appendices
+\section{Result Attachments}
+\subsection{Patient Data Analysis 1}
+electrode analysis:
+5.20 +/- 2.26 average RS in each 10ms.
+1.28 +/- 0.80 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+116 total amount of RS in 60s.
+393.88 +/- 163.87 ms average duration.
+41.05 +/- 16.97 ms average cycle length.
+0.21 +/- 0.07 mm/ms average movement speed.
+
+[group of 250-500]
+96 total amount of RS in 60s.
+332.81 +/- 71.05 ms average duration.
+41.62 +/- 16.35 ms average cycle length.
+0.20 +/- 0.08 mm/ms average movement speed.
+
+[group of 500-1000]
+19 total amount of RS in 60s.
+661.58 +/- 126.19 ms average duration.
+38.25 +/- 21.58 ms average cycle length.
+0.21 +/- 0.03 mm/ms average movement speed.
+
+[group of 1000-2000]
+1 total amount of RS in 60s.
+1170.00 +/- 0.00 ms average duration.
+28.00 +/- 0.00 ms average cycle length.
+0.26 +/- 0.00 mm/ms average movement speed.
+
+[group of $>=$2000]
+no data
+
+\subsection{Patient Data Analysis 2}
+electrode analysis:
+6.40 +/- 3.06 average RS in each 10ms.
+2.20 +/- 1.17 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+96 total amount of RS in 60s.
+683.44 +/- 893.17 ms average duration.
+72.27 +/- 93.17 ms average cycle length.
+0.24 +/- 0.07 mm/ms average movement speed.
+
+[group of 250-500]
+63 total amount of RS in 60s.
+302.86 +/- 60.23 ms average duration.
+80.52 +/- 79.03 ms average cycle length.
+0.24 +/- 0.08 mm/ms average movement speed.
+
+[group of 500-1000]
+17 total amount of RS in 60s.
+742.35 +/- 164.94 ms average duration.
+79.33 +/- 158.27 ms average cycle length.
+0.25 +/- 0.05 mm/ms average movement speed.
+
+[group of 1000-2000]
+10 total amount of RS in 60s.
+1277.00 +/- 192.82 ms average duration.
+27.00 +/- 2.36 ms average cycle length.
+0.25 +/- 0.03 mm/ms average movement speed.
+
+[group of $>=$2000]
+6 total amount of RS in 60s.
+3523.33 +/- 1654.98 ms average duration.
+28.33 +/- 6.66 ms average cycle length.
+0.23 +/- 0.02 mm/ms average movement speed.
+
+\subsection{Patient Data Analysis 3}
+electrode analysis:
+9.58 +/- 4.58 average RS in each 10ms.
+2.28 +/- 1.52 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+256 total amount of RS in 60s.
+334.41 +/- 103.46 ms average duration.
+33.33 +/- 10.80 ms average cycle length.
+0.28 +/- 0.09 mm/ms average movement speed.
+
+[group of 250-500]
+233 total amount of RS in 60s.
+308.97 +/- 57.57 ms average duration.
+33.44 +/- 11.04 ms average cycle length.
+0.28 +/- 0.09 mm/ms average movement speed.
+
+[group of 500-1000]
+23 total amount of RS in 60s.
+592.17 +/- 113.14 ms average duration.
+32.16 +/- 8.02 ms average cycle length.
+0.26 +/- 0.06 mm/ms average movement speed.
+
+[group of 1000-2000]
+no data
+
+[group of $>=$2000]
+no data
+
+\subsection{Patient Data Analysis 4}
+electrode analysis:
+9.15 +/- 4.85 average RS in each 10ms.
+1.97 +/- 1.47 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+263 total amount of RS in 60s.
+355.70 +/- 146.04 ms average duration.
+35.61 +/- 15.19 ms average cycle length.
+0.27 +/- 0.08 mm/ms average movement speed.
+
+[group of 250-500]
+239 total amount of RS in 60s.
+323.81 +/- 63.95 ms average duration.
+34.58 +/- 10.75 ms average cycle length.
+0.27 +/- 0.09 mm/ms average movement speed.
+
+[group of 500-1000]
+23 total amount of RS in 60s.
+619.13 +/- 122.17 ms average duration.
+47.10 +/- 37.13 ms average cycle length.
+0.27 +/- 0.07 mm/ms average movement speed.
+
+[group of 1000-2000]
+1 total amount of RS in 60s.
+1920.00 +/- 0.00 ms average duration.
+25.00 +/- 0.00 ms average cycle length.
+0.14 +/- 0.00 mm/ms average movement speed.
+
+[group of $>=$2000]
+no data
+
+\subsection{Patient Data Analysis 5}
+electrode analysis:
+14.38 +/- 5.25 average RS in each 10ms.
+2.63 +/- 1.53 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+490 total amount of RS in 60s.
+372.59 +/- 129.62 ms average duration.
+36.56 +/- 13.00 ms average cycle length.
+0.29 +/- 0.09 mm/ms average movement speed.
+
+[group of 250-500]
+424 total amount of RS in 60s.
+331.46 +/- 65.30 ms average duration.
+36.50 +/- 13.17 ms average cycle length.
+0.29 +/- 0.10 mm/ms average movement speed.
+
+[group of 500-1000]
+64 total amount of RS in 60s.
+624.38 +/- 109.86 ms average duration.
+37.05 +/- 12.07 ms average cycle length.
+0.30 +/- 0.08 mm/ms average movement speed.
+
+[group of 1000-2000]
+2 total amount of RS in 60s.
+1035.00 +/- 7.07 ms average duration.
+32.50 +/- 6.36 ms average cycle length.
+0.26 +/- 0.11 mm/ms average movement speed.
+
+[group of $>=$2000]
+no data
+
+\subsection{Patient Data Analysis 6}
+electrode analysis:
+14.56 +/- 5.46 average RS in each 10ms.
+2.76 +/- 1.45 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+498 total amount of RS in 60s.
+372.29 +/- 136.66 ms average duration.
+36.54 +/- 13.74 ms average cycle length.
+0.30 +/- 0.09 mm/ms average movement speed.
+
+[group of 250-500]
+429 total amount of RS in 60s.
+328.23 +/- 64.58 ms average duration.
+36.17 +/- 13.01 ms average cycle length.
+0.30 +/- 0.09 mm/ms average movement speed.
+
+[group of 500-1000]
+66 total amount of RS in 60s.
+624.39 +/- 106.96 ms average duration.
+39.27 +/- 17.88 ms average cycle length.
+0.29 +/- 0.09 mm/ms average movement speed.
+
+[group of 1000-2000]
+3 total amount of RS in 60s.
+1126.67 +/- 96.09 ms average duration.
+30.33 +/- 5.86 ms average cycle length.
+0.28 +/- 0.09 mm/ms average movement speed.
+
+[group of $>=$2000]
+no data
+
+\subsection{Patient Data Analysis 7}
+electrode analysis:
+3.80 +/- 2.22 average RS in each 10ms.
+1.17 +/- 0.87 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+314 total amount of RS in 60s.
+396.85 +/- 172.88 ms average duration.
+40.14 +/- 17.70 ms average cycle length.
+0.29 +/- 0.09 mm/ms average movement speed.
+
+[group of 250-500]
+253 total amount of RS in 60s.
+327.19 +/- 63.33 ms average duration.
+40.15 +/- 18.40 ms average cycle length.
+0.29 +/- 0.09 mm/ms average movement speed.
+
+[group of 500-1000]
+56 total amount of RS in 60s.
+649.11 +/- 141.63 ms average duration.
+39.66 +/- 15.04 ms average cycle length.
+0.27 +/- 0.09 mm/ms average movement speed.
+
+[group of 1000-2000]
+5 total amount of RS in 60s.
+1096.00 +/- 36.47 ms average duration.
+44.60 +/- 9.94 ms average cycle length.
+0.29 +/- 0.05 mm/ms average movement speed.
+
+[group of $>=$2000]
+no data
+
+\subsection{Patient Data Analysis 8}
+electrode analysis:
+3.94 +/- 2.34 average RS in each 10ms.
+1.16 +/- 0.89 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+326 total amount of RS in 60s.
+401.99 +/- 164.19 ms average duration.
+41.00 +/- 16.82 ms average cycle length.
+0.28 +/- 0.09 mm/ms average movement speed.
+
+[group of 250-500]
+262 total amount of RS in 60s.
+335.42 +/- 65.01 ms average duration.
+40.75 +/- 17.20 ms average cycle length.
+0.28 +/- 0.09 mm/ms average movement speed.
+
+[group of 500-1000]
+61 total amount of RS in 60s.
+650.66 +/- 128.42 ms average duration.
+42.49 +/- 15.52 ms average cycle length.
+0.26 +/- 0.07 mm/ms average movement speed.
+
+[group of 1000-2000]
+3 total amount of RS in 60s.
+1160.00 +/- 78.10 ms average duration.
+34.33 +/- 7.02 ms average cycle length.
+0.25 +/- 0.08 mm/ms average movement speed.
+
+[group of $>=$2000]
+no data
+
+\subsection{Patient Data Analysis 9}
+electrode analysis:
+4.32 +/- 2.47 average RS in each 10ms.
+1.16 +/- 1.01 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+273 total amount of RS in 60s.
+363.81 +/- 117.64 ms average duration.
+35.69 +/- 11.86 ms average cycle length.
+0.29 +/- 0.09 mm/ms average movement speed.
+
+[group of 250-500]
+239 total amount of RS in 60s.
+329.41 +/- 65.64 ms average duration.
+35.27 +/- 11.96 ms average cycle length.
+0.29 +/- 0.09 mm/ms average movement speed.
+
+[group of 500-1000]
+34 total amount of RS in 60s.
+605.59 +/- 119.17 ms average duration.
+38.67 +/- 10.87 ms average cycle length.
+0.30 +/- 0.07 mm/ms average movement speed.
+
+[group of 1000-2000]
+no data
+
+[group of $>=$2000]
+no data
+
+\subsection{Patient Data Analysis 10}
+electrode analysis:
+4.24 +/- 2.47 average RS in each 10ms.
+1.45 +/- 1.11 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+281 total amount of RS in 60s.
+347.86 +/- 103.06 ms average duration.
+34.48 +/- 10.43 ms average cycle length.
+0.30 +/- 0.09 mm/ms average movement speed.
+
+[group of 250-500]
+255 total amount of RS in 60s.
+322.00 +/- 60.06 ms average duration.
+34.59 +/- 10.64 ms average cycle length.
+0.30 +/- 0.09 mm/ms average movement speed.
+
+[group of 500-1000]
+26 total amount of RS in 60s.
+601.54 +/- 92.59 ms average duration.
+33.52 +/- 8.29 ms average cycle length.
+0.29 +/- 0.08 mm/ms average movement speed.
+
+[group of 1000-2000]
+no data
+
+[group of $>=$2000]
+no data
+
+\subsection{Patient Data Analysis 11}
+electrode analysis:
+2.28 +/- 1.95 average RS in each 10ms.
+1.22 +/- 1.03 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+264 total amount of RS in 60s.
+434.05 +/- 192.32 ms average duration.
+42.87 +/- 19.28 ms average cycle length.
+0.28 +/- 0.09 mm/ms average movement speed.
+
+[group of 250-500]
+191 total amount of RS in 60s.
+339.90 +/- 71.06 ms average duration.
+42.91 +/- 18.97 ms average cycle length.
+0.29 +/- 0.09 mm/ms average movement speed.
+
+[group of 500-1000]
+69 total amount of RS in 60s.
+647.10 +/- 130.07 ms average duration.
+42.04 +/- 19.99 ms average cycle length.
+0.26 +/- 0.07 mm/ms average movement speed.
+
+[group of 1000-2000]
+4 total amount of RS in 60s.
+1255.00 +/- 179.35 ms average duration.
+54.75 +/- 22.94 ms average cycle length.
+0.26 +/- 0.08 mm/ms average movement speed.
+
+[group of $>=$2000]
+no data
+
+\subsection{Patient Data Analysis 12}
+electrode analysis:
+1.61 +/- 1.73 average RS in each 10ms.
+1.60 +/- 1.02 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+229 total amount of RS in 60s.
+437.25 +/- 285.97 ms average duration.
+44.84 +/- 29.71 ms average cycle length.
+0.27 +/- 0.10 mm/ms average movement speed.
+
+[group of 250-500]
+180 total amount of RS in 60s.
+331.94 +/- 63.34 ms average duration.
+45.89 +/- 31.80 ms average cycle length.
+0.28 +/- 0.10 mm/ms average movement speed.
+
+[group of 500-1000]
+38 total amount of RS in 60s.
+662.89 +/- 136.80 ms average duration.
+41.97 +/- 23.30 ms average cycle length.
+0.26 +/- 0.09 mm/ms average movement speed.
+
+[group of 1000-2000]
+10 total amount of RS in 60s.
+1218.00 +/- 255.94 ms average duration.
+38.80 +/- 9.07 ms average cycle length.
+0.21 +/- 0.06 mm/ms average movement speed.
+
+[group of $>=$2000]
+1 total amount of RS in 60s.
+3010.00 +/- 0.00 ms average duration.
+NaN +/- NaN ms average cycle length.
+0.11 +/- 0.00 mm/ms average movement speed.
+
+\subsection{Patient Data Analysis 13}
+electrode analysis:
+4.71 +/- 2.47 average RS in each 10ms.
+1.78 +/- 1.04 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+387 total amount of RS in 60s.
+396.67 +/- 157.39 ms average duration.
+39.51 +/- 15.96 ms average cycle length.
+0.28 +/- 0.08 mm/ms average movement speed.
+
+[group of 250-500]
+317 total amount of RS in 60s.
+336.31 +/- 64.75 ms average duration.
+39.65 +/- 16.27 ms average cycle length.
+0.28 +/- 0.08 mm/ms average movement speed.
+
+[group of 500-1000]
+65 total amount of RS in 60s.
+637.38 +/- 116.14 ms average duration.
+38.51 +/- 14.35 ms average cycle length.
+0.27 +/- 0.07 mm/ms average movement speed.
+
+[group of 1000-2000]
+5 total amount of RS in 60s.
+1094.00 +/- 72.32 ms average duration.
+43.00 +/- 18.15 ms average cycle length.
+0.25 +/- 0.02 mm/ms average movement speed.
+
+[group of $>=$2000]
+no data
+
+\subsection{Patient Data Analysis 14}
+electrode analysis:
+4.70 +/- 2.48 average RS in each 10ms.
+1.81 +/- 1.08 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+373 total amount of RS in 60s.
+376.38 +/- 133.60 ms average duration.
+37.20 +/- 13.45 ms average cycle length.
+0.28 +/- 0.08 mm/ms average movement speed.
+
+[group of 250-500]
+320 total amount of RS in 60s.
+333.16 +/- 66.21 ms average duration.
+37.27 +/- 13.34 ms average cycle length.
+0.28 +/- 0.09 mm/ms average movement speed.
+
+[group of 500-1000]
+52 total amount of RS in 60s.
+628.85 +/- 127.86 ms average duration.
+36.49 +/- 14.15 ms average cycle length.
+0.27 +/- 0.07 mm/ms average movement speed.
+
+[group of 1000-2000]
+1 total amount of RS in 60s.
+1080.00 +/- 0.00 ms average duration.
+52.00 +/- 0.00 ms average cycle length.
+0.24 +/- 0.00 mm/ms average movement speed.
+
+[group of $>=$2000]
+no data
+
+\subsection{Patient Data Analysis 15}
+electrode analysis:
+5.51 +/- 2.77 average RS in each 10ms.
+1.58 +/- 1.05 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+365 total amount of RS in 60s.
+384.44 +/- 144.76 ms average duration.
+37.64 +/- 14.51 ms average cycle length.
+0.29 +/- 0.09 mm/ms average movement speed.
+
+[group of 250-500]
+313 total amount of RS in 60s.
+338.66 +/- 68.55 ms average duration.
+37.91 +/- 15.19 ms average cycle length.
+0.29 +/- 0.09 mm/ms average movement speed.
+
+[group of 500-1000]
+49 total amount of RS in 60s.
+628.37 +/- 119.40 ms average duration.
+36.18 +/- 9.78 ms average cycle length.
+0.27 +/- 0.07 mm/ms average movement speed.
+
+[group of 1000-2000]
+3 total amount of RS in 60s.
+1176.67 +/- 105.99 ms average duration.
+33.33 +/- 4.73 ms average cycle length.
+0.28 +/- 0.11 mm/ms average movement speed.
+
+[group of $>=$2000]
+no data
+
+\subsection{Patient Data Analysis 16}
+electrode analysis:
+5.45 +/- 2.54 average RS in each 10ms.
+1.51 +/- 1.07 average FS in each 10ms.
+ 
+atrium RS analysis:
+
+[group of all RS]
+405 total amount of RS in 60s.
+383.80 +/- 142.06 ms average duration.
+37.85 +/- 14.27 ms average cycle length.
+0.29 +/- 0.08 mm/ms average movement speed.
+
+[group of 250-500]
+332 total amount of RS in 60s.
+329.04 +/- 63.32 ms average duration.
+37.08 +/- 13.67 ms average cycle length.
+0.29 +/- 0.08 mm/ms average movement speed.
+
+[group of 500-1000]
+72 total amount of RS in 60s.
+627.50 +/- 127.23 ms average duration.
+41.19 +/- 16.45 ms average cycle length.
+0.29 +/- 0.08 mm/ms average movement speed.
+
+[group of 1000-2000]
+1 total amount of RS in 60s.
+1020.00 +/- 0.00 ms average duration.
+49.00 +/- 0.00 ms average cycle length.
+0.31 +/- 0.00 mm/ms average movement speed.
+
+[group of $>=$2000]
+no data
+
+% use section* for acknowledgment
+% \section*{Acknowledgment}
+
+% \bibliographystyle{ieeetr}
+% \bibliography{reference}
+
+\end{document}
